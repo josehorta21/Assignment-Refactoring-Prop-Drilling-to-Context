@@ -1,0 +1,282 @@
+/* ── Base ──────────────────────────────────────── */
+.app {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #f0f4ff 0%, #e8eaf6 100%);
+  color: #2c3e50;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  display: flex;
+  flex-direction: column;
+}
+
+code {
+  background: #eef2ff;
+  color: #667eea;
+  padding: 0.1rem 0.4rem;
+  border-radius: 4px;
+  font-size: 0.88em;
+  font-family: 'SF Mono', Menlo, Consolas, monospace;
+}
+
+/* ── Header ────────────────────────────────────── */
+.app-header {
+  text-align: center;
+  padding: 2.5rem 1.5rem 1.5rem;
+  max-width: 1100px;
+  width: 100%;
+  margin: 0 auto;
+}
+
+.app-title {
+  font-size: 2.5rem;
+  font-weight: 800;
+  margin: 0 0 0.5rem;
+  letter-spacing: -0.5px;
+  color: #2c3e50;
+}
+
+.app-subtitle {
+  font-size: 1.05rem;
+  color: #7f8c8d;
+  margin: 0 0 1.75rem;
+  font-weight: 500;
+}
+
+/* ── Tabs ──────────────────────────────────────── */
+.tabs {
+  display: inline-flex;
+  background: white;
+  padding: 0.4rem;
+  border-radius: 12px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.06);
+  gap: 0.35rem;
+  flex-wrap: wrap;
+}
+
+.tab {
+  padding: 0.65rem 1.25rem;
+  border: none;
+  border-radius: 8px;
+  font-size: 0.88rem;
+  font-weight: 700;
+  color: #7f8c8d;
+  cursor: pointer;
+  transition: all 0.2s;
+  background: transparent;
+  font-family: inherit;
+}
+
+.tab:hover {
+  color: #667eea;
+}
+
+.tab--active {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  box-shadow: 0 4px 10px rgba(102, 126, 234, 0.3);
+}
+
+/* ── Main ──────────────────────────────────────── */
+.app-main {
+  max-width: 1100px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 1rem 1.5rem 3rem;
+  flex: 1;
+  display: grid;
+  gap: 1.5rem;
+}
+
+.version {
+  background: white;
+  border-radius: 16px;
+  padding: 1.75rem;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+}
+
+.version--before {
+  border-top: 5px solid #e74c3c;
+}
+
+.version--after {
+  border-top: 5px solid #27ae60;
+}
+
+.version-header {
+  margin-bottom: 1.5rem;
+  padding-bottom: 1.25rem;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.version-title {
+  font-size: 1.4rem;
+  font-weight: 800;
+  margin: 0 0 0.5rem;
+  color: #2c3e50;
+}
+
+.version-description {
+  font-size: 0.95rem;
+  color: #636e72;
+  margin: 0;
+  line-height: 1.6;
+}
+
+/* ── Layer tags (visual hierarchy) ─────────────── */
+.layer-tag {
+  display: inline-block;
+  font-size: 0.72rem;
+  font-weight: 800;
+  color: #e74c3c;
+  background: #fef2f2;
+  padding: 0.3rem 0.7rem;
+  border-radius: 999px;
+  margin-bottom: 0.75rem;
+  letter-spacing: 0.02em;
+}
+
+.layer-tag--clean {
+  color: #27ae60;
+  background: #d4edda;
+}
+
+.layer-tag--uses {
+  color: #667eea;
+  background: #eef2ff;
+}
+
+/* ── Component cards (Dashboard, Sidebar, UserProfile) ── */
+.dashboard,
+.sidebar,
+.user-profile {
+  border: 2px dashed #d0d0d0;
+  border-radius: 12px;
+  padding: 1.25rem;
+  margin-top: 0.85rem;
+}
+
+.dashboard {
+  border-color: #fbd38d;
+  background: #fffbeb;
+}
+
+.sidebar {
+  border-color: #fbd38d;
+  background: #fef5e7;
+}
+
+.user-profile {
+  border-color: #c7d2fe;
+  background: #f0f4ff;
+}
+
+.user-profile--after {
+  border-color: #86efac;
+  background: #d4edda;
+}
+
+.dashboard-title,
+.sidebar-title {
+  font-size: 1.1rem;
+  font-weight: 700;
+  margin: 0 0 0.5rem;
+  color: #2c3e50;
+}
+
+.profile-title {
+  font-size: 1rem;
+  font-weight: 700;
+  margin: 0 0 0.85rem;
+  color: #2c3e50;
+}
+
+.dashboard-text,
+.sidebar-text {
+  margin: 0 0 0.5rem;
+  font-size: 0.88rem;
+  color: #636e72;
+  line-height: 1.6;
+}
+
+/* ── Profile fields ────────────────────────────── */
+.profile-fields {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  margin-bottom: 0.85rem;
+}
+
+.field {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.45rem 0.75rem;
+  background: white;
+  border-radius: 6px;
+  font-size: 0.88rem;
+}
+
+.field-label {
+  color: #7f8c8d;
+  font-weight: 600;
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.field-value {
+  color: #2c3e50;
+  font-weight: 600;
+}
+
+.field-value--theme {
+  text-transform: capitalize;
+}
+
+/* ── Toggle theme button ──────────────────────── */
+.toggle-theme-btn {
+  width: 100%;
+  padding: 0.6rem;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-weight: 700;
+  font-size: 0.88rem;
+  cursor: pointer;
+  transition: all 0.2s;
+  font-family: inherit;
+  box-shadow: 0 4px 10px rgba(102, 126, 234, 0.25);
+}
+
+.toggle-theme-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 15px rgba(102, 126, 234, 0.35);
+}
+
+/* ── Footer ───────────────────────────────────── */
+.app-footer {
+  text-align: center;
+  padding: 1.5rem;
+  color: #b2bec3;
+  font-size: 0.85rem;
+  background: white;
+  border-top: 1px solid #f0f0f0;
+}
+
+.app-footer p {
+  margin: 0;
+}
+
+/* ── Responsive ───────────────────────────────── */
+@media (max-width: 700px) {
+  .app-main {
+    padding: 1rem;
+  }
+  .tabs {
+    flex-direction: column;
+    width: 100%;
+  }
+  .tab {
+    width: 100%;
+  }
+}
